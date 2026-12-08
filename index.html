@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>羅美棠 Mia｜3D / 2D 美術 &amp; 遊戲開發作品集</title>
+  <meta name="description" content="羅美棠（Mia）個人求職作品集 — 專精 3D 建模場景、Unity 遊戲特效 VFX &amp; Shader Graph、Spine2D / Live2D 動態、2D 商業插畫與 Unity WebGL / AR 互動開發。">
+  <meta property="og:title" content="羅美棠 Mia｜3D / 2D 美術 &amp; 遊戲開發作品集">
+  <meta property="og:description" content="橫跨 3D 建模場景、遊戲特效、Live2D / Spine2D、2D 插畫與 Unity 互動開發的視覺創作者作品集。">
+  <meta property="og:image" content="assets/images/scene-palace-vr.webp">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/webp" href="assets/images/avatar-mia-3d.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="回到首頁">
+        <img src="assets/images/avatar-mia-3d.webp" alt="Mia 虛擬形象" class="brand-avatar" width="36" height="36">
+        <span class="brand-text">
+          <strong>羅美棠 Mia</strong>
+          <small>3D / 2D Artist</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="主要導覽">
+        <a href="#featured">精選代表作</a>
+        <a href="#portfolio">完整作品集</a>
+        <a href="#skills">技能工具</a>
+        <a href="#about">經歷與專案</a>
+        <a href="#contact" class="nav-cta">聯絡面試</a>
+      </nav>
+
+      <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="開啟選單" aria-expanded="false" aria-controls="mobile-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="行動版導覽" hidden>
+      <a href="#featured">精選代表作</a>
+      <a href="#portfolio">完整作品集</a>
+      <a href="#skills">技能工具</a>
+      <a href="#about">經歷與專案</a>
+      <a href="#contact">聯絡面試</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-location">Taiwan · 可配合全職面試與專案合作</span>
+          </div>
+
+          <h1 class="hero-title">
+            你好，我是羅美棠 <span class="hero-en">Mia</span>
+          </h1>
+          <p class="hero-role" id="hero-role">3D / 2D 美術 &amp; 遊戲開發設計師</p>
+          <p class="hero-tagline" id="hero-tagline"></p>
+
+          <div class="hero-actions">
+            <a href="#portfolio" class="btn btn-primary">瀏覽完整作品集</a>
+            <a href="#contact" class="btn btn-secondary">聯絡與面試邀約</a>
+          </div>
+
+          <div class="hero-stats" id="hero-stats" aria-label="創作亮點數據"></div>
+
+          <div class="hero-links" aria-label="外部作品平台">
+            <a href="https://www.youtube.com/@Maktia" target="_blank" rel="noopener noreferrer" class="quick-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+              YouTube 頻道
+            </a>
+            <a href="https://sketchfab.com/maktia86" target="_blank" rel="noopener noreferrer" class="quick-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7l-9-5zm0 2.3L18.7 8 12 11.7 5.3 8 12 4.3zM5 9.8l6 3.3v6.5l-6-3.3V9.8zm14 6.5-6 3.3v-6.5l6-3.3v6.5z"/></svg>
+              Sketchfab 3D
+            </a>
+            <a href="https://maktia8688.itch.io/catcangohome" target="_blank" rel="noopener noreferrer" class="quick-link">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12l3 4v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8l3-4zm2 7v2H6v2h2v2h2v-2h2v-2h-2v-2H8zm7.5 1a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm3-2a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3z"/></svg>
+              itch.io 遊戲試玩
+            </a>
+          </div>
+        </div>
+
+        <!-- Dual 3D x 2D Studio Collage -->
+        <div class="hero-collage" aria-label="3D 與 2D 代表視覺展示">
+          <figure class="collage-card collage-main" data-open-item="scene-palace-vr">
+            <img src="assets/images/scene-palace-vr.webp" alt="故宮 VR 博物館 3D 場景美術" width="1200" height="675">
+            <figcaption class="collage-tag tag-cool">3D 場景 &amp; 即時渲染</figcaption>
+          </figure>
+
+          <figure class="collage-card collage-2d" data-open-item="illus-meco-mv">
+            <img src="assets/images/illus-meco-mv.webp" alt="2D 音樂 PV 商業插畫" width="800" height="450">
+            <figcaption class="collage-tag tag-warm">2D 插畫 &amp; 立繪</figcaption>
+          </figure>
+
+          <figure class="collage-card collage-vfx" data-open-item="vfx-skill-019">
+            <video src="assets/loops/vfx-skill-019.mp4" autoplay loop muted playsinline aria-label="Unity 粒子技能特效循環展示"></video>
+            <figcaption class="collage-tag tag-cool">Unity VFX</figcaption>
+          </figure>
+
+          <div class="collage-avatar-badge" title="Mia 3D 角色形象">
+            <img src="assets/images/avatar-mia-3d.webp" alt="Mia 3D 風格化角色形象" width="120" height="120">
+            <div>
+              <strong>3D × 2D 雙棲</strong>
+              <span>建模 · 特效 · 動態 · 插畫</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Works -->
+    <section class="section section-featured" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">精選代表作</h2>
+            <p class="section-desc">快速掌握 3D 建模場景、遊戲特效、Unity 互動開發與 2D 動態插畫的核心戰力，點擊卡片可立即放大檢視或播放。</p>
+          </div>
+          <a href="#portfolio" class="section-link">查看全部 114 件作品</a>
+        </div>
+
+        <div class="featured-grid" id="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- Full Filterable Portfolio Gallery -->
+    <section class="section section-portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">完整作品集</h2>
+            <p class="section-desc" id="category-desc">橫跨 3D 建模、場景渲染、VFX/Shader、Unity 互動、Spine2D/Live2D、2D 插畫與展場 UI/UX</p>
+          </div>
+          <div class="gallery-summary" id="gallery-summary" aria-live="polite"></div>
+        </div>
+
+        <div class="filter-bar" id="filter-bar" role="tablist" aria-label="作品分類篩選"></div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+
+        <div class="gallery-more-wrap" id="gallery-more-wrap" hidden>
+          <button type="button" class="btn btn-secondary" id="gallery-more-btn">載入更多作品</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Software Matrix -->
+    <section class="section section-skills" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 class="section-title">技能與軟體工具</h2>
+            <p class="section-desc">熟悉從 2D 原畫設定、3D 建模貼圖、引擎燈光與特效 Shader 到互動介面整合的完整製作管線。</p>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- About, Experience & Milestones -->
+    <section class="section section-about" id="about">
+      <div class="container">
+        <div class="about-intro-card">
+          <div class="about-portrait-wrap">
+            <img src="assets/images/avatar-mia-2d.webp" alt="羅美棠 Mia 藝術肖像" class="about-portrait" loading="lazy">
+          </div>
+          <div class="about-bio-wrap">
+            <h2 class="section-title">關於我與工作經歷</h2>
+            <div id="about-bio"></div>
+            <div class="collab-wrap">
+              <h3>曾合作領域與單位</h3>
+              <div class="collab-tags" id="collab-tags"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="resume-columns">
+          <div class="resume-col">
+            <h3 class="subsection-title">工作經驗與學歷</h3>
+            <div class="timeline" id="experience-list"></div>
+            <div class="edu-card" id="education-card"></div>
+          </div>
+
+          <div class="resume-col">
+            <h3 class="subsection-title">2017–2025 代表專案事蹟</h3>
+            <ul class="milestones-list" id="milestones-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="contact-card">
+        <div class="contact-copy">
+          <h2>歡迎面試邀約與合作聯繫</h2>
+          <p>若您正在尋找能兼顧 3D / 2D 美術質感、引擎特效與跨部門溝通的創作者，歡迎透過 Email 或 Line 與我聯繫，我會盡快回覆。</p>
+        </div>
+
+        <div class="contact-actions">
+          <div class="contact-item">
+            <span class="contact-label">Email</span>
+            <div class="contact-value-row">
+              <a href="mailto:may8312001@gmail.com" class="contact-value">may8312001@gmail.com</a>
+              <button type="button" class="copy-btn" data-copy="may8312001@gmail.com">複製</button>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-label">Line ID</span>
+            <div class="contact-value-row">
+              <span class="contact-value">@maktia</span>
+              <button type="button" class="copy-btn" data-copy="@maktia">複製</button>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="https://www.youtube.com/@Maktia" target="_blank" rel="noopener noreferrer" class="social-pill">YouTube · 郇淵*mia</a>
+            <a href="https://sketchfab.com/maktia86" target="_blank" rel="noopener noreferrer" class="social-pill">Sketchfab 3D</a>
+            <a href="https://maktia8688.itch.io/catcangohome" target="_blank" rel="noopener noreferrer" class="social-pill">itch.io 作品</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="footer-year">2026</span> 羅美棠 Mia. All rights reserved.</span>
+        <a href="#hero" class="back-to-top">回到頂部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="關閉預覽">✕</button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="上一件作品">‹</button>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="下一件作品">›</button>
+
+      <div class="lightbox-stage" id="lightbox-stage"></div>
+
+      <div class="lightbox-meta">
+        <div class="lightbox-meta-main">
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-subtitle"></p>
+        </div>
+        <div class="lightbox-meta-right">
+          <div class="lightbox-tools" id="lightbox-tools"></div>
+          <a id="lightbox-ext" class="btn btn-secondary btn-sm" href="#" target="_blank" rel="noopener noreferrer" hidden>開啟外部連結</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
